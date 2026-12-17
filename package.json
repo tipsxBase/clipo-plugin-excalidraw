@@ -1,0 +1,20 @@
+{
+  "name": "clipo-plugin-excalidraw",
+  "version": "1.4.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test *.check.mjs"
+  },
+  "dependencies": {
+    "clipo-plugin-sdk": "link:../clipo-plugin-sdk",
+    "@excalidraw/excalidraw": "0.18.1",
+    "react": "19.2.5",
+    "react-dom": "19.2.5"
+  },
+  "devDependencies": {
+    "vite": "8.0.10"
+  },
+  "packageManager": "pnpm@9.14.4+sha1.64b6e81e79630419b675c555ef3b65607cfd6315"
+}
